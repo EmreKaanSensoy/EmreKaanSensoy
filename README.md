@@ -52,13 +52,13 @@ entegrasyonu, Smithery ile dağıtım. `Python` `FastMCP` `MCP` `REST API`
 bankası makaleleri ve analitik panosu. ActionCable ile gerçek zamanlı çağrı
 merkezi kanalı, Docker ve GitHub Actions ile CI. `Ruby on Rails` `PostgreSQL` `Docker`
 
-**LUNO — Proje Yönetim Platformu** · `LUNO`
-Ekip projelerinin baştan sona yönetildiği web uygulaması: Kanban panosu, Gantt
-şeması, takvim ve raporlama. Görev gecikme riskini tahmin eden ve kişi bazlı
-kapasite aşımında uyaran tahmin katmanı; toplantı notundan görev çıkarma ve
-büyük işleri alt görevlere bölme için LLM entegrasyonu. Scrum ile, bir haftalık
-sprintler halinde geliştirilen ekip projesi.
-`React` `TypeScript` `FastAPI` `PostgreSQL` `Docker` `Groq`
+**LUNO — Proje Yönetim Platformu** · [`sengka/LUNO`](https://github.com/sengka/LUNO) · ekip projesi
+8 kişilik ekipte FastAPI tabanlı backend geliştirdim: proje ve görev CRUD uçları,
+proje üyesi yönetimi, görev atama, öncelik ve efor puanı desteği, Kanban panosu,
+takvim ve Gantt şeması API'leri. Ayrıca görev gecikme riski seviyelerini
+hesaplayan ve bir üyenin kapasitesi aşıldığında atamayı uyaran risk katmanını
+yazdım. Scrum ile bir haftalık sprintler, PR tabanlı inceleme akışı.
+`Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `REST API`
 
 **Domates Yaprak Hastalığı Sınıflandırma** · `TomatoYZ`
 PlantVillage veri kümesi üzerinde domates yapraklarındaki bakteriyel leke, erken
